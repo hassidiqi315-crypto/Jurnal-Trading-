@@ -1,0 +1,2 @@
+# Jurnal-Trading-
+Trading
